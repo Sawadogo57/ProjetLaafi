@@ -1,0 +1,7 @@
+{
+  "python.languageServer": "Pylance",
+  "editor.quickSuggestions": {
+    "other": true
+  },
+  "editor.parameterHints.enabled": true
+}
